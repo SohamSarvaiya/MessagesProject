@@ -1,0 +1,33 @@
+# Flutter/Dart
+*.dart_tool/
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Android
+*.keystore
+*.jks
+local.properties
+.gradle/
+app_a/android/.gradle/
+app_b/android/.gradle/
+app_a/android/app/build/
+app_b/android/app/build/
+
+# Firebase — DO NOT COMMIT THESE
+app_a/android/app/google-services.json
+app_b/android/app/google-services.json
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
